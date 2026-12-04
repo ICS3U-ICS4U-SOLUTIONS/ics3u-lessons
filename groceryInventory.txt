@@ -1,0 +1,15 @@
+milk
+4
+4.99
+bread
+7
+3.99
+butter
+3
+5.99
+cheese
+5
+10.99
+yogurt
+6
+13.99
